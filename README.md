@@ -1,1 +1,1 @@
-# lxrdgatsby-asian-crypto-intel
+# Asian Crypto Intel
